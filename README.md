@@ -46,11 +46,7 @@ Place N Queens on an N × N board such that:
    - No adjacent Queen
 6. If valid, place Queen and move to next row
 7. If stuck, backtrack
-8. Print solution or:
-
-```
-No solution exists.
-```
+8. Print solution.
 
 ---
 
@@ -76,9 +72,7 @@ solve(row):
 
 ### Time Complexity (Worst Case)
 
-```
 O(N!)
-```
 
 ### Space Complexity
 
